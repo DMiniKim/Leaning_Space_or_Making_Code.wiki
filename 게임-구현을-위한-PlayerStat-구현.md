@@ -1,5 +1,5 @@
 먼저 아래 코드는 Player의 Stat만을 관리하기 위한 클래스를 구현을 했다
-```#pragma once
+`#pragma once
 #include "Util.h"
 #include "SFML/Graphics.hpp"
 
@@ -102,4 +102,4 @@ public:
 	void Reset(); // 플레이어 상태 초기화 함수
 };
 
-```
+`
